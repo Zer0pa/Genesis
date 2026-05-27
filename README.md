@@ -1,31 +1,41 @@
-# Genesis - Comparative Determinism Experiment
+# Genesis
 
-> Live window into the Zer0pa lab. Genesis is a computation experiment, not a codec or productized service.
+> Product-page mirror for `/computation/Genesis/`.
+> Live public repo: [Zer0pa/Genesis](https://github.com/Zer0pa/Genesis).
+> GitHub Markdown cannot reproduce the website typography, CSS, JavaScript, scroll behavior, or live bento layout; this README translates the product page into GitHub-safe Markdown evidence blocks.
 
-## What This Is
+## 0. Install / Developer Commands
 
-Genesis is a pure-rational deterministic computation experiment: 74 receipt cells pass, cross-platform parity holds, v2.0 symmetry tests remain open.
+The product page is the positioning authority. This section is the only retained developer-surface material from the previous root README.
 
-Genesis is a research artifact: a pure-rational deterministic dynamical system on a settled mathematical substrate, exercised on commodity hardware to ask whether **non-trivial computation can be byte-identically reproducible across hardware, thermal conditions, time, and re-execution**. The v1.0 RM10 (Android, aarch64) proof surface contains **31,560 / 31,560 Phase 0 `verify.json` SHA-256 hashes byte-identical to the source-hardcoded canonical `97bd7d…`** across four BITDET cells (10×6, 50×6, 200×6, 5000×6 invocations on cpu0–cpu5). Cross-platform parity is established at the canonical-pipeline level: `solve_h2.json = 62897b…` matches byte-exact between the M1 host build and the RM10 cross-compiled build of the standalone `snic_rust` pipeline. K2-task cross-platform parity is confirmed at `--steps 30`: RM10 `BITDET_K2_S30_BIG` reproduces the same `k2_summary.json` SHA `0b5442f9…` as the M1 host Phase 1 BITDET run. Phase 2 and 2.5 add 56 K2-task cells, all PASS with `unique_canonical_sha_count = 1`, and the aggregated σ″ curve in [`proofs/artifacts/sigma_curve_full.tsv`](proofs/artifacts/sigma_curve_full.tsv). Phase 3 prep contributes 11 BIG cells in-repo (`BITDET_K2_S1_BIG`..`S9_BIG`, `S30_BIG`, `S56_BIG`) plus the complete parity-sweep extension at `BITDET_K2_S20_PARITY`, `BITDET_K2_S40_PARITY`, `BITDET_K2_S50_PARITY`. **74 cells total in-repo / 74 PASS / 0 divergences.** The v1.0 closure is summarised in [`reports/GENESIS_FINAL_REPORT_2026-05-01.md`](reports/GENESIS_FINAL_REPORT_2026-05-01.md).
+```bash
+cargo build --release --target aarch64-linux-android -p io_cli --bin snic_rust
+```
 
-Genesis IS: a deterministic Rust pipeline (`build-2d → lift-3d → solve-h2 → verify`) over `Q` (rationals; no floats in the math path), driven by a sealed [`configs/CONFIG.json`](inputs/substrate_285v.json), running standalone on Android with no host scripting, no `cargo`, no source tree on device. Genesis IS NOT: a codec, a productized service, a unified platform, or a portfolio-wide architecture. The `genesis_comparative` workstream is one research artifact in the Zer0pa portfolio under `LicenseRef-Zer0pa-GDM3-RRL-1.0`; it scopes to the four pre-registered comparisons enumerated in §"The Falsification Surface" below and nothing more.
+## Product Page Mirror
 
-**Honest blocker (v1.0 closure):** the v1.0 backend chain is closed and the phone has been released for other experiments. Phase 0, Phase 1, Phase 2, Phase 2.5, Phase 3 prep BIG, and Phase 3 parity-sweep are all in repo (74 cells, all PASS). Three of the four pre-registered comparisons settle empirically with receipt evidence; the fourth (D₆-vs-C₃ symmetry) lands as a structurally-complete analytic disposition (substrate inclusion D₆ ⊃ C₃ confirmed; the operator-approved D3 pattern is exactly Z₂-invariant by construction; numerical Z₂-projection observable would require a Z₂-asymmetric pattern, i.e. a new chain run, which is **deferred to v2.0**). The pattern-degeneracy alternative reading for flat σ″ is also v2.0 work. K2-task host-side byte-comparison at S20 / S40 / S50 against the in-repo RM10 anchors is host-only and remains a small open task; not phone-blocking. The repo at this commit is the canonical v1.0 surface for remote review; future receipts will append to a v2.0 branch when reactivated.
+**Product-page title:** Genesis · A pure-rational deterministic computation experiment · Zer0pa
 
-Category: research artifact in the Zer0pa portfolio under `LicenseRef-Zer0pa-GDM3-RRL-1.0`; settled-substrate dynamics on a 285-vertex graph; comparative methodology against a sibling lane (`dm3_runner`, parked, source-unrecovered) — see [`LANE_DISTINCTION.md`](LANE_DISTINCTION.md).
+**Product-page description:** Genesis · 285-vertex D6 substrate · pure-rational deterministic pipeline receipts · 31,560 RM10 Phase-0 hashes match canonical 97bd7d… · 74/74 receipt cells pass · 3 empirical DM3 comparisons settled · D6-vs-C3 Z2 projection deferred to v2.0 · no connected PyPI package · tag v1.0.0 only · GitHub Zer0pa/Genesis
 
----
+### Hero Translation
 
-## System Mechanics
+> 00 · GENESIS · DETERMINISTIC COMPUTATIONRESEARCH-READY · SOURCE OPEN Meru — geometric computation. Two independent builds, 31,560 matching hashes, one canonical SHA · Genesis · github.com/Zer0pa/Genesis A computational result is only as real as the next person's ability to reproduce it. Genesis takes a non-trivial Rust pipeline over a 285-vertex geometric substrate, compiles it twice on different machines — one Snapdragon 8 Elite, one Apple M1 — and shows that every one of 31,560 Phase 0 hashes agrees on the same canonical signature. 74 evidence cells pass with zero divergences. Three of four pre-registered comparisons are settled; one symmetry test is held to v2.0.
+
+## Positioning
 
 | Field | Value |
 | --- | --- |
-| Architecture | DETERMINISTIC_COMPUTATION_SUBSTRATE |
-| Substrate | `P_95 x K_3`; 285 vertices; D6 symmetry; Q/Pythagorean rational math path |
-| Execution | Rust pipeline: build-2d -> lift-3d -> solve-h2 -> verify |
-| Hardware Surface | RM10 Android ARM64 plus M1 host comparisons |
-| Mechanics | receipt cells, SHA-256 hash gates, K2 scar dynamics, thermal-cycle replay |
-| Open Gate | Z2-asymmetric observable and alternative-pattern v2.0 work |
+| Section | computation |
+| Product route | /computation/Genesis/ |
+| Live public repository | https://github.com/Zer0pa/Genesis |
+| Repo identity used here | Genesis |
+| Website display identity | Genesis |
+| Verdict | PARTIAL |
+| Posture | v1.0_closed_v2.0_deferred |
+| Headline metric | 74 receipt cells in-repo / 74 PASS / 0 divergences. 31,560 Phase 0 verify hashes byte-identical to source-canonical. Cross-platform parity M1↔RM10 confirmed at canonical pipeline and K2-task S30 level. σ″-curve flat at best_uplift = 3.000000 across S20..S56 with real pre-convergence transient at S1..S9. v1.0 comparison surface: 3 of 4 pre-registered comparisons settled empirically; D₆-vs-C₃ symmetry analytic/deferred to v2.0. |
+| Honest blocker | v1.0 backend chain closed 2026-05-01; phone released. D₆-vs-C₃ symmetry (Comparison #4) lands as analytic/deferred: structural inclusion D₆ ⊃ C₃ confirmed; numerical Z₂-projection requires a Z₂-asymmetric pattern (new chain run), deferred to v2.0. Pattern-degeneracy alternative for flat σ″ also v2.0. Host-only open item: K2-task parity widening at S20/S40/S50 (RM10 anchors in-repo; M1 byte-comparison pending, does not require chain reactivation). dm3_runner source recovery is external. |
+| Mechanics asset from product page |  |
 
 ## Key Metrics
 
@@ -36,32 +46,16 @@ Category: research artifact in the Zer0pa portfolio under `LicenseRef-Zer0pa-GDM
 | K2 cross-platform parity | S30 byte-identical | RM10 vs M1 host |
 | Pre-registered comparisons | 3 settled empirically; 1 analytic/deferred | v1.0 comparison surface |
 
-> Source: `reports/GENESIS_FINAL_REPORT_2026-05-01.md`, `proofs/manifests/CURRENT_AUTHORITY_PACKET.md`, `proofs/artifacts/sigma_curve_full.tsv`, and `project_contract.json`.
+## Proof Anchors
 
-## Repo Identity
-
-| Field | Value |
+| Path | State |
 | --- | --- |
-| Identifier | Genesis |
-| Repository | https://github.com/Zer0pa/Genesis |
-| Portfolio | Computation |
-| Visibility | INTERNAL |
-| Default Branch | main |
-| Authority Source | `reports/GENESIS_FINAL_REPORT_2026-05-01.md`; `proofs/manifests/CURRENT_AUTHORITY_PACKET.md` |
-| License | LicenseRef-Zer0pa-GDM3-RRL-1.0 |
-
-## Readiness
-
-| Field | Value |
-| --- | --- |
-| Evidence posture | v1.0 backend chain closed; internal visibility |
-| Receipt cells | 74 PASS / 0 divergence |
-| Phone state | released for other experiments |
-| Authority | `reports/GENESIS_FINAL_REPORT_2026-05-01.md` |
-
-### Honest Blocker
-
-The direct numerical Z2-projection observable and alternative-pattern tests are deferred to v2.0; host-side S20/S40/S50 parity widening remains small host-only work; dm3_runner source recovery is external.
+| reports/GENESIS_FINAL_REPORT_2026-05-01.md | v1.0 final synthesis: four comparison verdicts, determinism scorecard, analytic Z₂ disposition, settled/deferred/falsification path |
+| PRD_GENESIS_COMPARATIVE_v1_DRAFT_20260427.md | Operator's source-of-truth PRD; four pre-registered comparisons; test program; deployment recipe; boundaries |
+| project_contract.json | 12-key formal contract: 6 claims, 7 observables, 9 acceptance tests, 7 forbidden proxies, 9 references, 6 deliverables; uncertainty markers |
+| LANE_DISTINCTION.md | Formal separation of Genesis (285v, D₆) from dm3_runner (380v, C₃, parked); Resolution clause for Phase A anchors |
+| proofs/manifests/CURRENT_AUTHORITY_PACKET.md | Current authority packet: substrate, hashes, 74 receipt counts, verdicts, open items |
+| proofs/artifacts/sigma_curve_full.tsv | Aggregated Phase 2 + 2.5 + Phase 3 prep + parity-sweep σ″ curve table; all 74 cells PASS |
 
 ## What We Prove
 
@@ -72,7 +66,7 @@ The direct numerical Z2-projection observable and alternative-pattern tests are 
 - **K2 port lands on host and RM10 (Phase 1+)** — `k2-scars` subcommand of `snic_rust`, all numeric work via `num_rational::BigRational` (no f32/f64 in math path; floats only for `printf`); two consecutive host `k2-scars --steps 30` runs produce byte-identical `k2_summary.json` SHA `0b5442f9…`; `BITDET_K2_S30_BIG` on RM10 reproduces the same SHA byte-for-byte; Phase 2/2.5 and Phase 3 prep RM10 cells preserve per-cell K2 BITDET with `unique_canonical_sha_count = 1`.
 - **σ″ curve receipts (Phase 2/2.5 + Phase 3 prep complete + parity-sweep complete)** — 74 total receipt cells are in [`proofs/artifacts/cells/`](proofs/artifacts/cells/), all PASS. The Genesis K2 σ″ curve is flat at `best_uplift = 3.000000` across S20 and S28..S56, with a pre-convergence transient peaking at S2 = 6.5 and settling to 3.0 by S10; Phase 3 prep confirms the S1..S9 transient structure at 600× replicate scale per step, S30 steady-state at 1,200×, S56 far-end steady-state at 300× under thermal cycling, and the parity-sweep extension at S20 / S40 / S50 (300× per step, all PASS, RM10 anchor SHAs `74fa0b8a…` / `38be38e2…` / `f5cd3876…`).
 
-## What We Don't Claim
+## What We Do Not Claim
 
 - Genesis is not a codec, productized service, unified platform, or portfolio-wide architecture.
 - Genesis does not prove a general computation substrate beyond the pre-registered v1.0 comparison surface.
@@ -80,7 +74,11 @@ The direct numerical Z2-projection observable and alternative-pattern tests are 
 - The flat sigma curve does not by itself decide substrate-easy versus pattern-degenerate explanations.
 - Genesis does not recover or identify dm3_runner source; that remains a sibling-lane external dependency.
 
-## Verification Status
+## Blockers / Failures
+
+> v1.0 backend chain closed 2026-05-01; phone released. D₆-vs-C₃ symmetry (Comparison #4) lands as analytic/deferred: structural inclusion D₆ ⊃ C₃ confirmed; numerical Z₂-projection requires a Z₂-asymmetric pattern (new chain run), deferred to v2.0. Pattern-degeneracy alternative for flat σ″ also v2.0. Host-only open item: K2-task parity widening at S20/S40/S50 (RM10 anchors in-repo; M1 byte-comparison pending, does not require chain reactivation). dm3_runner source recovery is external.
+
+## Verification Surface
 
 | Code | Check | Verdict |
 | --- | --- | --- |
@@ -88,219 +86,145 @@ The direct numerical Z2-projection observable and alternative-pattern tests are 
 | V_02 | In-repo receipt cells: 74/74 pass, unique SHA count stable | PASS |
 | V_03 | K2 S30 RM10/M1 cross-platform parity | PASS |
 | V_04 | v1.0 final report and authority packet present | PASS |
-| V_05 | Z2-asymmetric numerical observable | DEFERRED |
-
-## Proof Anchors
-
-| Path | State |
-| --- | --- |
-| `reports/GENESIS_FINAL_REPORT_2026-05-01.md` | VERIFIED |
-| `PRD_GENESIS_COMPARATIVE_v1_DRAFT_20260427.md` | VERIFIED |
-| `project_contract.json` | VERIFIED |
-| `LANE_DISTINCTION.md` | VERIFIED |
-| `proofs/manifests/CURRENT_AUTHORITY_PACKET.md` | VERIFIED |
-| `proofs/artifacts/sigma_curve_full.tsv` | VERIFIED |
-
-## Repo Shape
-
-| Field | Value |
-| --- | --- |
-| Proof Anchors | 6 display anchors |
-| Portfolio | Computation |
-| Authority Source | `reports/GENESIS_FINAL_REPORT_2026-05-01.md` |
-| Substrate | `inputs/substrate_285v.json` |
-| Harness | `harness/phone/`; `harness/host/` |
-| Proofs | `proofs/`; `reports/` |
-| Support Sections | Reviewer Pack; Substrate; Falsification Surface; Sibling Lane; Reproduce; Methodology |
-
-## Reviewer Pack
-
-This is the curated v1.0 review surface. Read these ten in order for the full path from headline to substrate to receipts to verdicts:
-
-1. [`README.md`](README.md) (this file) — entry, scope, headline numbers, posture
-2. [`reports/GENESIS_FINAL_REPORT_2026-05-01.md`](reports/GENESIS_FINAL_REPORT_2026-05-01.md) — v1.0 final synthesis: four comparison verdicts, determinism scorecard, analytic Z₂ disposition, settled / pending / falsification path
-3. [`AUDITOR_PLAYBOOK.md`](AUDITOR_PLAYBOOK.md) — 30-minute outsider audit + FAQ (project, substrate, determinism, K2, methodology, license, v2.0)
-4. [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) — full local reproduction recipe (cross-compile, deploy, smoke-test)
-5. [`docs/SUBSTRATE.md`](docs/SUBSTRATE.md) — settled substrate identity (T(3,21), D₆, 285v, Q-Pythagorean)
-6. [`docs/K2_PROTOCOL.md`](docs/K2_PROTOCOL.md) — K2 algorithm specification (Bhupura/Lotus, scar weights, dynamics, KPI schema)
-7. [`docs/DETERMINISM.md`](docs/DETERMINISM.md) — exact-rational discipline (BigRational, no-float policy, cross-iter / cross-instance / cross-platform proofs)
-8. [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — chain architecture, receipt schema, **and** Operations Manual (manifest format, launch / stop / pull / recovery; for v2.0 reactivation)
-9. [`LANE_DISTINCTION.md`](LANE_DISTINCTION.md) — Genesis (285v, D₆) vs dm3_runner (380v, C₃) formal separation; cross-lane framing
-10. [`RESISTANCE.md`](RESISTANCE.md) — four named corruptions (`fp-rushtoend`, `fp-NULLasout`, `fp-flatteryasfreedom`, `fp-counterfactual-prd-premise`, `fp-shapematchRE`); methodology / honesty discipline
-
-Outside the pack but in the repo (legal / admin / contract / historical, not part of the curated science surface): `LICENSE`, `CITATION.cff`, `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `project_contract.json` (machine-readable formal contract referenced from the pack), `PRD_GENESIS_COMPARATIVE_v1_DRAFT_20260427.md` (operator's source-of-truth pre-registration), `HANDOVER_2026-04-27.md` and `ADVISORY_2026-04-27.md` (historical session decisions D1–D6), `harness/host/HASH_GATE_DISPOSITION.md` (D1 BENIGN diagnosis), `.gpd/` (state and decision ledger), `proofs/` (manifests, receipts, figures), `harness/`, `inputs/`.
-
----
-
-## The Substrate
-
-The substrate is settled at the algebraic-topological level by the prior workstream `substrate-reconstruction-2026-04-26`. Genesis does not re-derive it.
-
-| Property | Value |
-|---|---|
-| Graph | 285 vertices, 567 edges, 48 D₆ orbits (47 size-6 + 1 size-3 waist) |
-| Symmetry group | D₆ = S₃ × Z₂ (full automorphism group of the substrate) |
-| Topological identity | T(3,21) torus link on T² — seven full twists in `(σ₁σ₂)²¹` |
-| Number field | `Q` over Pythagorean rationals (no floating-point in math path) |
-| Spectral fingerprint | 190 distinct eigenvalue levels; λ_max = 3.9989; Fiedler = 0.001071; Z₂ mirror (95 singly + 95 doubly degenerate) |
-| Source | `/Users/Zer0pa/DM3/substrate-reconstruction-2026-04-26/SHARE_2026-04-27/` (lanes 01, 04, 05) |
-
-The substrate fixture used by the K2 port is committed at [`inputs/substrate_285v.json`](inputs/substrate_285v.json) (285 vertices, 567 edges, 48 D₆ orbits, Bhupura/Lotus pattern indices baked in per decision D3).
-
-The substrate identification is read directly from the open Genesis source — `crates/io_cli/src/main.rs` constructs the graph and computes the canonical pipeline; the canonical hashes `CANONICAL_VERIFY_HASH = 97bd7d…` and `CANONICAL_SOLVE_HASH = 62897b…` are hardcoded in `crates/genesis_cli/src/main.rs`. The Genesis Comparative experiment treats those substrate facts as anchors, not open questions.
-
----
-
-## The Falsification Surface
-
-Four comparisons against the closed `dm3_runner` binary's signature observables were pre-registered in [`PRD_GENESIS_COMPARATIVE_v1_DRAFT_20260427.md`](PRD_GENESIS_COMPARATIVE_v1_DRAFT_20260427.md) §"Pre-registered, falsifiable" and formalized as claims in [`project_contract.json`](project_contract.json). Both positive and negative results are equally valued.
-
-This is a **cross-lane** falsification surface in the sense of [`LANE_DISTINCTION.md`](LANE_DISTINCTION.md): the Genesis lane (285v, D₆, T(3,21), source-available) and the dm3_runner lane (380v, C₃, source-unrecovered) are different mathematical objects. The four comparisons probe whether dm3's signature observables are substrate-attributed (and would carry to Genesis) or augmentation-layer-attributed (and would not).
-
-| # | Comparison | Hypothesis | Falsification | Verdict |
-|---|---|---|---|---|
-| 1 | **Cycle-7 attribution** (claim `claim-cycle7-attribution`) | Genesis K2 σ″ curve has dominant period 7 (substrate-attributed: T(3,21) seven twists carry through to dynamics) | Genesis cycles at period 6, 8, or aperiodic (augmentation-attributed) | **AUGMENTATION-ATTRIBUTED** — Genesis is flat at 3.0 from S20 through S56; cycle-probe cells at S12+ are all 3.0; no cycle-7 structure is visible in Genesis K2 under D3 |
-| 2 | **s50-cliff attribution** (claim `claim-s50cliff-augmentation`) | Genesis does NOT cliff at `--steps=50` with `best_uplift = 0.000000` (cliff is augmentation-class) | Genesis also cliffs at exactly s50 = 0.000000 (substrate-class) | **CONFIRMED** — K2_S49, K2_S50, and K2_S51 all return `best_uplift = 3.000000`; Genesis does not cliff at s50 |
-| 3 | **σ″-curve shape diff** (claim `claim-sigma-curve-diff`) | Genesis σ″ curve is numerically distinct from dm3's fixture table at one or more pre-registered step values | Tabulated diff (Genesis − dm3) reported per step with 95% CI | **CONFIRMED** — Genesis is flat at `3.000000` across [S20, S56] while dm3 is a trimodal sawtooth with exact-zero cliff at S50 |
-| 4 | **D₆-vs-C₃ symmetry** (claim `claim-symmetry-D6vsC3`) | Genesis is observably mirror-symmetric (Z₂-projection ≈ 0) where dm3 is mirror-broken (C₃ ⊂ D₆); structural evidence for augmentation-as-symmetry-breaker | Genesis is also mirror-broken despite D₆ substrate | **PENDING** — Z₂-asymmetric observable on Genesis substrate must be designed and pre-registered before a SYMMETRY cell; Monte Carlo baseline mandatory |
-
-dm3_runner fixture values used as comparison anchors (from 8 sessions of receipts; see `ref-dm3-sigma-findings` in [`project_contract.json`](project_contract.json)): trimodal sawtooth peaks at s33=1.873756, s41=1.708374, s49=1.819397, s56=1.970840; drops at s34=1.370651, s43=1.160828; cliff at s50 = exactly 0.000000; period ~7 steps.
-
-The flat σ″ result settles the three K2-shape comparisons under the operator-approved D3 pattern choice, but it does not prove why Genesis is flat. The honest caveat remains: `best_uplift = 3.000000` with uniform `|scar| = 1.2` may reflect (a) the D6 substrate making K2 trivially recoverable, or (b) a degenerate pattern choice from D3 (rank-1 effect of disjoint Bhupura(282)+Lotus(3) outer products). Phase 2.5 shows the dynamics is not a toy constant: S1..S9 contain a real pre-convergence transient, peaking at S2 = 6.5 and settling by S10.
-
----
-
-## Sibling Lane - DM3
-
-Genesis and DM3 are two graphs related by one discrete arithmetic step on the same 95-station path base. The Genesis substrate is `P_95 ☐ K_3` (285 vertices, 567 edges, 96 triangular faces, `Aut = D_6` of order 12); the DM3 loaded fixture is `P_95 ☐ K_4` (380 vertices, 946 edges, `Aut = C_2 × S_4` of order 48); the two are connected by complete-graph fiber promotion `K_3 → K_4`. The Genesis 285-vertex substrate is **bit-identical** to the DM3 internal default skeleton — the graph that `Dm3State::initialize → build_helix_meru → build_dual_meru` constructs when no fixture is loaded — so Genesis is, by construction, a source-available falsifiable instance of DM3's `K_3` surface. The relationship is lateral, not subordinate: same path base, same upstream Rust pipeline (`yantra_2d → lift_3d → yantra_3d_dual`), with the source-built mesh authority byte-identical between the two geometry bundles at `dual_meru_mesh.ply` SHA `7ee17457b7daeec565bb1e06982b8a1facd8169f` and `dual_meru_yantra_2d.svg` SHA `a1dbf572167960b9bd348d392d3405b1114db1ef`. The visual receipt is at [`proofs/artifacts/figures/dm3_vs_genesis_fiber_promotion.png`](proofs/artifacts/figures/dm3_vs_genesis_fiber_promotion.png) — six panels showing the full helical columns, single-station insets (K_3 triangle versus K_4 tetrahedron), and the V/E/spectrum/Aut arithmetic of the promotion; caption + falsification path documented at [`proofs/artifacts/figures/dm3_vs_genesis_fiber_promotion.txt`](proofs/artifacts/figures/dm3_vs_genesis_fiber_promotion.txt). DM3's `R8` Tier-3 live runtime trace remains `OPEN_TIER3_BLOCKED` and is the open authority gate on the K_4 side; the four pre-registered comparisons in §"The Falsification Surface" probe whether DM3's signature observables (cycle-7, s50-cliff, σ″-curve shape, C_3 mirror-breaking) are substrate-attributed (would carry to Genesis on K_3) or augmentation-attributed (would not). Cross-repository pointer: [`Zer0pa/DM3`](https://github.com/Zer0pa/DM3) (public).
-
----
-
-## Reproduce
-
-Full procedure: [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md). Sketch:
-
-```bash
-# 1. Cross-compile snic_rust for RM10 (aarch64-linux-android24)
-export NDK=/usr/local/share/android-ndk
-export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER=$NDK/toolchains/llvm/prebuilt/darwin-x86_64/bin/aarch64-linux-android24-clang
-export CC_aarch64_linux_android=$CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER
-export AR_aarch64_linux_android=$NDK/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar
-cargo build --release --target aarch64-linux-android -p io_cli --bin snic_rust
-
-# 2. Deploy to RM10 (cpu0–cpu5; cpu7 is dm3_runner's; cpu6 thermal margin)
-adb -s FY25013101C8 push target/aarch64-linux-android/release/snic_rust /data/local/tmp/genesis/
-adb -s FY25013101C8 push harness/phone/*.sh /data/local/tmp/genesis/harness/
-adb -s FY25013101C8 shell chmod +x /data/local/tmp/genesis/snic_rust /data/local/tmp/genesis/harness/*.sh
-
-# 3. Smoke-test bit-determinism (single core)
-adb -s FY25013101C8 shell taskset 0x01 /data/local/tmp/genesis/harness/run_genesis_cell.sh BITDET_SMOKE
-
-# 4. Verify the canonical hash
-adb -s FY25013101C8 shell sha256sum /data/local/tmp/genesis/cells/BITDET_SMOKE/verify.json
-# Expected: 97bd7d... (source-hardcoded CANONICAL_VERIFY_HASH)
-
-# 5. Launch the autonomous chain (resume-safe; dm3_runner on cpu7 is untouched)
-adb -s FY25013101C8 shell /data/local/tmp/genesis/harness/resume_chain.sh
-```
-
-The hash-gate must match before any cell of substantive work runs. Halt and consult [`harness/host/HASH_GATE_DISPOSITION.md`](harness/host/HASH_GATE_DISPOSITION.md) on any out-of-family mismatch.
-
----
-
-## Repository Layout
-
-```
-genesis_comparative/
-├── README.md                              this file
-├── LICENSE                                Genesis-DM3 RRL v1.0 canonical text
-├── CITATION.cff                           machine-readable citation
-├── REPRODUCIBILITY.md                     reproduction recipe (full)
-├── SECURITY.md                            vulnerability reporting
-├── CONTRIBUTING.md                        contribution rules
-├── CHANGELOG.md                           public delta log
-│
-├── PRD_GENESIS_COMPARATIVE_v1_DRAFT_20260427.md   research surface (PRD)
-├── project_contract.json                  research surface (formal claims)
-├── RESISTANCE.md                          research surface (corruption protocol)
-├── LANE_DISTINCTION.md                    research surface (Genesis vs dm3_runner)
-│
-├── .gpd/
-│   ├── PROJECT.md                         goals, scope, constraints
-│   ├── ROADMAP.md                         phases 0–3
-│   ├── STATE.md                           live state, retractions, decisions
-│   └── state.json                         GPD machine-readable mirror
-│
-├── inputs/
-│   └── substrate_285v.json                substrate fixture (285v, 48 orbits)
-│
-├── harness/
-│   ├── host/
-│   │   └── HASH_GATE_DISPOSITION.md       D1 BENIGN diagnosis
-│   └── phone/
-│       ├── run_genesis_cell.sh            per-invocation harness
-│       ├── launch_genesis_batch.sh        N parallel invocations, cpu0–5 mask
-│       ├── thermal_coordinator.sh         80°C Genesis-zone ceiling, debounce, SIGSTOP/SIGCONT
-│       ├── genesis_chain_v1.sh            resume-safe master orchestrator
-│       ├── master_watcher.sh              watchdog, 30s poll
-│       ├── resume_chain.sh                idempotent re-launch
-│       └── cells.txt                      cell manifest
-│
-├── proofs/                                authority packet, receipts, sigma curve
-│   ├── manifests/CURRENT_AUTHORITY_PACKET.md
-│   └── artifacts/
-│
-├── artifacts/                             pulled receipts (per chain close)
-│
-└── reports/                               substrate-reconstruction reports
-                                           (Genesis final report at chain close)
-```
-
-Surfaces:
-- **Research:** PRD, RESISTANCE, LANE_DISTINCTION, project_contract, .gpd/
-- **Engineering:** harness/, inputs/, proofs/ (receipt authority), artifacts/
-- **Policy:** LICENSE, CITATION.cff, REPRODUCIBILITY.md, SECURITY.md, CONTRIBUTING.md, CHANGELOG.md, README.md
-
----
-
-## v1.0 Closure & v2.0 Outlook
-
-The v1.0 backend chain is closed (2026-05-01). The phone has been released for other experiments. The Phase 3 final synthesis is at [`reports/GENESIS_FINAL_REPORT_2026-05-01.md`](reports/GENESIS_FINAL_REPORT_2026-05-01.md).
-
-What remains as host-only or v2.0 work:
-
-- **K2-task cross-platform parity widen-coverage at S20 / S40 / S50** — `Host-Only`. RM10 anchors are now in-repo (`74fa0b8a…` / `38be38e2…` / `f5cd3876…`). Host-side M1 byte comparison at those step values is a small task; does not require chain reactivation.
-- **Numerical Z₂-projection observable for Comparison #4** — `Deferred to v2.0`. The analytic disposition lands the structural inclusion D₆ ⊃ C₃ and proves the operator-approved D3 pattern is exactly Z₂-invariant by construction (see [`reports/GENESIS_FINAL_REPORT_2026-05-01.md`](reports/GENESIS_FINAL_REPORT_2026-05-01.md) §"Comparison #4"). A direct numerical Z₂-projection requires a Z₂-asymmetric pattern (a new chain run); operator-visible decision required to reactivate.
-- **Bhupura/Lotus pattern choice (the rank-1 degenerate-K2 question)** — `Deferred to v2.0`. Phase 2 + 2.5 confirm flat steady-state behavior under D3 with a non-trivial pre-convergence transient. Alternative D₆ orbit picks remain the discriminator for substrate-easy vs pattern-degenerate explanations of flat σ″.
-- **Cross-substrate K2 with alternative D₆ orbit picks** — `Deferred to v2.0`. Alternative orbit pairings (partitioning the 47 size-6 orbits differently, or using non-disjoint pattern supports) become the second-pass design.
-- **Sibling lane source recovery (`dm3_runner`)** — `Operations / External Dependency`. dm3_runner's source has not been recovered; separate workstream. Genesis comparisons stand on the eight sessions of dm3 receipts and the σ″ fixture table; full attribution analysis on the dm3 side is gated on source recovery in that lane.
-
----
-
-## Methodology + Discipline
-
-The work is governed by:
-
-- [`RESISTANCE.md`](RESISTANCE.md) — four named corruptions (rush-to-green-flag, NULL-as-out, efficiency-as-corner-cutting, flattery-as-freedom); plus the lane-specific `fp-shapematchRE` (spectral match ≠ identity; three-tier evidence required for any attribution claim) and `fp-counterfactual-prd-premise` (PRD's "you built a multithreaded harness" was counterfactual; from-scratch K2 port is the actual scope). Re-engagement gate after corruption episode is binding for all agents.
-- [`project_contract.json`](project_contract.json) — 12-key GPD-schema formal contract: 6 claims, 7 observables, 9 acceptance tests, 7 forbidden proxies, 9 references, 6 deliverables, uncertainty markers. GPD CLI verdict: `mode=approved`, `errors=[]`, `warnings=[]`, `decisive_target_count=19`. Every claim in this README traces to a contract entry.
-- [`LANE_DISTINCTION.md`](LANE_DISTINCTION.md) — Genesis (285v, D₆, source-available, forward methodology) is not dm3_runner (380v, C₃, source-unrecovered, backwards methodology). All cross-lane comparisons are explicitly framed as such; the four pre-registered comparisons in §"Falsification Surface" ARE cross-lane and properly framed.
-- Substrate-reconstruction lane (`/Users/Zer0pa/DM3/substrate-reconstruction-2026-04-26/SHARE_2026-04-27/`) — settled-identity authority for T(3,21) / D₆ / Q-Pythagorean / 285v. Re-derivation is out of scope.
-- The Zer0pa Live Project Ethos: portfolio-not-platform; always-in-beta as positive commercial posture; honesty as posture, continuous improvement as cadence.
-
----
+| V_05 | Z2-asymmetric numerical observable (deferred to v2.0) | PENDING |
 
 ## License
 
-[`LicenseRef-Zer0pa-GDM3-RRL-1.0`](LICENSE). Genesis is covered by the Zer0pa Genesis-DM3 Research and Receipt License v1.0 together with the sibling DM3 artefact. The license preserves lane distinction and receipts-first discipline; it does not assert a unified platform or generalised cross-artefact computation.
+| Field | Value |
+| --- | --- |
+| License | GDM3-RRL-1.0 |
+| Authority source | README.md |
+
+## Upcoming Workstreams
+
+| Category | Summary |
+| --- | --- |
+| Active Engineering | K2-task cross-platform parity widening at S20/S40/S50 (host-only): RM10 anchor SHAs in-repo (74fa0b8a/38be38e2/f5cd3876); M1 byte-comparison pending — does not require chain reactivation. |
+| Research-Deferred — Investigation Underway | Numerical Z₂-projection observable for D₆-vs-C₃ symmetry comparison; alternative-orbit K2 pattern picks (discriminate substrate-easy from pattern-degenerate flat σ″); dm3_runner source recovery (external dependency). All deferred to v2.0. |
+
+## Related Repos
+
+No related repos are declared on the product page frontmatter.
+
+<details>
+<summary>Full Visible Product-Page Bento Translation</summary>
+
+This section preserves the product page cells as Markdown text blocks. It intentionally omits shared site navigation, footer chrome, CSS, and scripts.
+
+### Bento Cell 1
+
+> 00 · GENESIS · DETERMINISTIC COMPUTATIONRESEARCH-READY · SOURCE OPEN Meru — geometric computation. Two independent builds, 31,560 matching hashes, one canonical SHA · Genesis · github.com/Zer0pa/Genesis A computational result is only as real as the next person's ability to reproduce it. Genesis takes a non-trivial Rust pipeline over a 285-vertex geometric substrate, compiles it twice on different machines — one Snapdragon 8 Elite, one Apple M1 — and shows that every one of 31,560 Phase 0 hashes agrees on the same canonical signature. 74 evidence cells pass with zero divergences. Three of four pre-registered comparisons are settled; one symmetry test is held to v2.0.
+
+### Bento Cell 2
+
+> 01 · THE GAPNO RECEIPT Build the same code twice independently. No receipt proves both got the same answer.
+
+### Bento Cell 3
+
+> 02 · MARKETSADJACENT FORECASTS Simulation software ’30$32.8B Edge AI software ’30$66.5B Digital engineering ’30$74.2B Verification software ’30$15.7B Digital trust tooling ’30$41.8B Five neighbouring markets all assume one floor that almost nobody checks: rebuild a computation and get the identical bytes back.
+
+### Bento Cell 4
+
+> 03 · VALUE $74.2B The 2030 digital-engineering market — built on a rebuild sameness nobody has been counting.
+
+### Bento Cell 5
+
+> 04 · INSIGHT Build it twice. Get the same answer. That's the proof.
+
+### Bento Cell 6
+
+> 05.1 · CURRENT TECHASSUMED, NOT PROVEN Containers, seeded randomness, floating-point discipline, and tolerance thresholds reduce drift between two builds of the same scientific code. They do not produce a public, counted answer to the plain question: did the bytes match?
+
+### Bento Cell 7
+
+> 05.2 · OUR TECHTWO BUILDS, ONE SHA Genesis runs a pure-rational Rust pipeline — every math-path value a BigRational, no floating-point — over a 285-vertex D6 substrate. The same source is compiled twice: once on a Snapdragon 8 Elite, once on an Apple M1. Both builds produce 31,560 Phase 0 hashes that agree on a single canonical signature. Across 74 evidence cells, zero divergences.
+
+### Bento Cell 8
+
+> 05.3 · BENCHMARKSV1.0 EVIDENCE CHAIN Cells74/74PASS Hashes31,560Phase 0 Divergence0cells DM33/4settled Evidence cellsPASS DM3 comparisons3/4 Z2DEFERRED Scope: v1.0 only · no PyPI distribution yet · the D6-vs-C3 Z2 symmetry check is held to v2.0.
+
+### Bento Cell 9
+
+> 06 · MEASUREMENTTWO-BUILD HASH AGREEMENT 74 evidence cells. Two builds. 31,560 hashes agree.
+
+### Bento Cell 10
+
+> 06.1 · COMPARATIVE VALIDATION · PHASE 0 HASH AGREEMENT M1 build SHAMATCH RM10 build SHAMATCH solve_h2.jsonMATCH K2 S30MATCH Apple M1 and Snapdragon 8 Elite return one canonical signature across 31,560 hashes. solve_h2.json and the K2 step-30 trajectory match byte-for-byte. Three of four pre-registered comparisons are settled; the D6-vs-C3 symmetry observable is deferred to v2.0.
+
+### Bento Cell 11
+
+> 07 · KEY METRICSMEASURED RESULTS
+
+### Bento Cell 12
+
+> 07.1 · 74 EVIDENCE CELLS 74/74 Evidence cells closed · zero divergences across both builds
+
+### Bento Cell 13
+
+> 07.2 · PHASE-0 HASHES 31,560 Identical hashes on two independent builds · byte for byte
+
+### Bento Cell 14
+
+> 07.3 · CANONICAL SHA 1 One canonical signature · across all 31,560 hashes
+
+### Bento Cell 15
+
+> 07.4 · PRE-REG COMPARISONS 3/4 Pre-registered comparisons settled · the fourth held to v2.0
+
+### Bento Cell 16
+
+> 07.5 · K2 PARITY S30OK One step depth agrees across builds · the next three still pending
+
+### Bento Cell 17
+
+> 08 · DETERMINISMBYTE-IDENTICAL ACROSS BUILDS Two builds. One SHA. 31,560 hashes agree.
+
+### Bento Cell 18
+
+> 08.1 · WHAT DETERMINISTIC MEANSPER-BUILD, PER-CELL Two independent builds of the same Rust pipeline — Snapdragon 8 Elite and Apple M1 — run against the same 285-vertex D6 substrate and return the same verify.json signature across 31,560 Phase 0 hashes. Cross-build parity is confirmed for solve_h2.json and for K2 at step 30. Every math-path value is BigRational; no floating-point is involved on the math path. Byte-exactness is verified per cell and per build against declared canonical hashes. Genesis does not claim all architectures, all step depths, or v2.0 symmetry parity, and says so explicitly.
+
+### Bento Cell 19
+
+> 08.2 · THE FIDELITY GAP Honest Blocker · Bounded to v1.0 receipts. No PyPI package: the existing genesis name is unrelated, zer0pa-genesis is absent. The Cargo/Rust source is not yet substantiated in public form. The v1.0.0 tag has no Release object. The D6-vs-C3 Z2 symmetry observable and step-20/40/50 host widening remain open.
+
+### Bento Cell 20
+
+> 09 WHEN A COMPUTATION KEEPS ITS IDENTITY.
+
+### Bento Cell 21
+
+> 09.1 · THE AMBITION A computational result should mean the same thing on the second machine, the next year, and in the next reviewer's hands. Genesis narrows scope until that sameness is countable rather than promised, so downstream science and engineering can finally point to one stable object instead of an approximate rerun.
+
+### Bento Cell 22
+
+> 09.2 · WHAT WORKS NOW What holds today: 31,560 Phase 0 hashes match across two independent builds, with zero divergences across 74 evidence cells.
+
+### Bento Cell 23
+
+> 09.3 · WHAT'S STILL OPEN Still open: published Cargo source, the D6-vs-C3 symmetry test, step-20/40/50 host widening, and a PyPI distribution.
+
+### Bento Cell 24
+
+> 09.4 · BUILD VARIANCE · NEAR-TERM (12–24 MO) Rebuild variance gets a counted number A simulation team that today writes “results are reproducible to within tolerance” gains a sharper line to draw. When 31,560 hashes either match or do not, internal review meetings about rebuild drift stop being narrative and start being a count.
+
+### Bento Cell 25
+
+> 09.5 · CROSS-PLATFORM · NEAR-TERM (12–24 MO) “It worked on my machine” stops winning A scientific collaboration that hands a pipeline between an Apple M1 laptop and an Android-class ARM handset can now demand the same canonical answer from both. Platform difference stops being an automatic excuse for unexplained divergence between collaborators.
+
+### Bento Cell 26
+
+> 09.6 · SCIENTIFIC CHAINS · MID-TERM (24–48 MO) Computational papers gain a stable referent A reviewer assessing a computational claim can be pointed at a retained hash chain rather than a re-run that approximates the original. The paper, the figure, and the underlying computation share one identity that later experiments can attach to.
+
+### Bento Cell 27
+
+> 09.7 · PROCUREMENT · MID-TERM (24–48 MO) Engineering reviews compare artifacts, not summaries A release-review board signing off on a regulated computational deliverable can compare retained hashes between candidate builds instead of reading prose. Deferred questions stay disclosed alongside the receipt; identity becomes checkable without trusting a vendor narrative.
+
+### Bento Cell 28
+
+> 09.8 · COMPUTATION IDENTITY · PARADIGM (48 MO+) A computation earns a stable identity When the same non-trivial computation can be rebuilt on independent hardware years apart and return identical bytes, regulators, courts, and scientific reviewers gain something they have never had: a computational result they can point to the way they point to a sample on a scale.
+
+</details>
 
 ---
 
-## Citation
-
-If you cite this work, see [`CITATION.cff`](CITATION.cff) for machine-readable form.
-
----
-
-## Contact
-
-architects@zer0pa.ai — Zer0pa (Pty) Ltd, Republic of South Africa.
+Source mapping: product route `/computation/Genesis/` -> live public repo `Zer0pa/Genesis`. README generated from product-page authority plus retained install/dev commands only.
