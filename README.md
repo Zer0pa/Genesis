@@ -78,7 +78,7 @@ adb -s FY25013101C8 shell /data/local/tmp/genesis/harness/resume_chain.sh
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<div><b>03 · VALUE</b></div>
+<div><b>03 · VALUE OF MARKET</b></div>
       <div><span>$74.2</span> <span>B</span></div>
       <div>The 2030 digital-engineering market &mdash; built on a rebuild sameness <b>nobody has been counting</b>.</div>
 </td>
