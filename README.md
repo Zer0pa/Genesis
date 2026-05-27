@@ -2,6 +2,13 @@
 
 ## Install / Developer Commands
 
+<!-- INSTALL-DX:START -->
+#### Package Boundary
+
+No connected PyPI package is claimed for this repository. The public `genesis` package name on PyPI is unrelated; use the source commands below.
+Use the repo-local source, dossier, or proof commands below; do not substitute an unrelated PyPI package.
+<!-- INSTALL-DX:END -->
+
 ```bash
 ### 1. Cross-compile snic_rust for RM10 (aarch64-linux-android24)
 export NDK=/usr/local/share/android-ndk
