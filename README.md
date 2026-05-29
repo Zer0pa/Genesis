@@ -1,37 +1,13 @@
 # Genesis
 
-## Install / Developer Commands
-
-<!-- INSTALL-DX:START -->
-#### Package Boundary
+## Package Boundary
 
 No connected PyPI package is claimed for this repository. The public `genesis` package name on PyPI is unrelated; use the source commands below.
 Use the repo-local source, dossier, or proof commands below; do not substitute an unrelated PyPI package.
-<!-- INSTALL-DX:END -->
 
-```bash
-### 1. Cross-compile snic_rust for RM10 (aarch64-linux-android24)
-export NDK=/usr/local/share/android-ndk
-export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER=$NDK/toolchains/llvm/prebuilt/darwin-x86_64/bin/aarch64-linux-android24-clang
-export CC_aarch64_linux_android=$CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER
-export AR_aarch64_linux_android=$NDK/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar
-cargo build --release --target aarch64-linux-android -p io_cli --bin snic_rust
+For full install, smoke, source, and developer commands, [click here](#install-developer-commands-detailed).
 
-### 2. Deploy to RM10 (cpu0–cpu5; cpu7 is dm3_runner's; cpu6 thermal margin)
-adb -s FY25013101C8 push target/aarch64-linux-android/release/snic_rust /data/local/tmp/genesis/
-adb -s FY25013101C8 push harness/phone/*.sh /data/local/tmp/genesis/harness/
-adb -s FY25013101C8 shell chmod +x /data/local/tmp/genesis/snic_rust /data/local/tmp/genesis/harness/*.sh
-
-### 3. Smoke-test bit-determinism (single core)
-adb -s FY25013101C8 shell taskset 0x01 /data/local/tmp/genesis/harness/run_genesis_cell.sh BITDET_SMOKE
-
-### 4. Verify the canonical hash
-adb -s FY25013101C8 shell sha256sum /data/local/tmp/genesis/cells/BITDET_SMOKE/verify.json
-### Expected: 97bd7d... (source-hardcoded CANONICAL_VERIFY_HASH)
-
-### 5. Launch the autonomous chain (resume-safe; dm3_runner on cpu7 is untouched)
-adb -s FY25013101C8 shell /data/local/tmp/genesis/harness/resume_chain.sh
-```
+---
 
 <table width="100%">
 <tr>
@@ -304,3 +280,40 @@ adb -s FY25013101C8 shell /data/local/tmp/genesis/harness/resume_chain.sh
 </td>
 </tr>
 </table>
+
+---
+
+<a id="install-developer-commands-detailed"></a>
+
+## Install / Developer Commands Detailed
+
+<!-- INSTALL-DX:START -->
+#### Package Boundary
+
+No connected PyPI package is claimed for this repository. The public `genesis` package name on PyPI is unrelated; use the source commands below.
+Use the repo-local source, dossier, or proof commands below; do not substitute an unrelated PyPI package.
+<!-- INSTALL-DX:END -->
+
+```bash
+### 1. Cross-compile snic_rust for RM10 (aarch64-linux-android24)
+export NDK=/usr/local/share/android-ndk
+export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER=$NDK/toolchains/llvm/prebuilt/darwin-x86_64/bin/aarch64-linux-android24-clang
+export CC_aarch64_linux_android=$CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER
+export AR_aarch64_linux_android=$NDK/toolchains/llvm/prebuilt/darwin-x86_64/bin/llvm-ar
+cargo build --release --target aarch64-linux-android -p io_cli --bin snic_rust
+
+### 2. Deploy to RM10 (cpu0–cpu5; cpu7 is dm3_runner's; cpu6 thermal margin)
+adb -s FY25013101C8 push target/aarch64-linux-android/release/snic_rust /data/local/tmp/genesis/
+adb -s FY25013101C8 push harness/phone/*.sh /data/local/tmp/genesis/harness/
+adb -s FY25013101C8 shell chmod +x /data/local/tmp/genesis/snic_rust /data/local/tmp/genesis/harness/*.sh
+
+### 3. Smoke-test bit-determinism (single core)
+adb -s FY25013101C8 shell taskset 0x01 /data/local/tmp/genesis/harness/run_genesis_cell.sh BITDET_SMOKE
+
+### 4. Verify the canonical hash
+adb -s FY25013101C8 shell sha256sum /data/local/tmp/genesis/cells/BITDET_SMOKE/verify.json
+### Expected: 97bd7d... (source-hardcoded CANONICAL_VERIFY_HASH)
+
+### 5. Launch the autonomous chain (resume-safe; dm3_runner on cpu7 is untouched)
+adb -s FY25013101C8 shell /data/local/tmp/genesis/harness/resume_chain.sh
+```
