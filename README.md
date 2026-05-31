@@ -13,7 +13,7 @@ For full install, smoke, source, and developer commands, [click here](#install-d
 <tr>
 <td width="100%" valign="top">
 <div><span><b>00 · GENESIS</b> · DETERMINISTIC COMPUTATION</span> <span>RESEARCH-READY · SOURCE OPEN</span></div>
-      <h1>Meru &mdash; <span>geometric computation.</span></h1>
+      <h1>3D Sri Yantra <span>Computation Lattice</span></h1>
       <p>Two independent builds, 31,560 matching hashes, one canonical SHA &middot; Genesis &middot; github.com/Zer0pa/Genesis</p>
       <p>A computational result is only as real as the next person's ability to reproduce it. Genesis takes a non-trivial Rust pipeline over a 285-vertex geometric substrate, compiles it twice on different machines — one Snapdragon 8 Elite, one Apple M1 — and shows that every one of <strong>31,560 Phase 0 hashes</strong> agrees on the same canonical signature. 74 evidence cells pass with zero divergences. Three of four pre-registered comparisons are settled; one symmetry test is held to v2.0.</p>
 </td>
